@@ -1,0 +1,8 @@
+{
+  "name": "Pulse",
+  "description": "An interactive, rapid-response visualizer and splash interface. Local help. Real fast.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
